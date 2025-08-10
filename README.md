@@ -66,29 +66,22 @@ Software layers:
 
 ```mermaid
 flowchart BT
-  subgraph "Infrastructure & Data Persistence"
-    direction TB
+  subgraph "Infrastructure & Data Storage"
     infra["openldr-infrastructure-super"]
     lab["openldr-lab-data"]
   end
 
   subgraph "Backend Microservices"
-    direction TB
     micro["openldr-microservices-super"]
-    micro_anchor((" "))
-    style micro_anchor fill:transparent,stroke:transparent
   end
 
   subgraph "Frontend Web UI"
-    direction TB
     web["openldr-web"]
-    web_anchor((" "))
-    style web_anchor fill:transparent,stroke:transparent
   end
 
-  infra --> micro_anchor
-  lab --> micro_anchor
-  micro_anchor --> web_anchor
+  infra --> micro
+  lab --> micro
+  micro --> web
 ```
 
 ### Docs
