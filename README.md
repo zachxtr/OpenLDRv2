@@ -66,7 +66,7 @@ Software layers:
 
 ```mermaid
 flowchart BT
-  subgraph "Infrastructure & Data Storage"
+  subgraph "Infrastructure & Data"
     infra["openldr-infrastructure-super"]
     lab["openldr-lab-data"]
   end
