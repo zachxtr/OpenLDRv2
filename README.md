@@ -68,11 +68,11 @@ cd ../openldr-lab-data
 - openldr-microservices-super/
 - openldr-web/
 
-Stack overview (left → right = bottom → top):
+Stack overview (bottom → top):
 
 ```mermaid
-flowchart LR
-  subgraph "Infrastructure & Data (Bottom)"
+flowchart BT
+  subgraph "Infrastructure & Data"
     infra["openldr-infrastructure-super"]
     lab["openldr-lab-data"]
   end
@@ -81,7 +81,7 @@ flowchart LR
     micro["openldr-microservices-super"]
   end
 
-  subgraph "Web UI (Top)"
+  subgraph "Web UI"
     web["openldr-web"]
   end
 
