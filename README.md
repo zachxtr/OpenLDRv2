@@ -48,12 +48,6 @@ cd ../openldr-lab-data
 ```
 
 ### Key URLs
-- APISIX Dashboard: http://localhost:9000
-- Keycloak: http://localhost:8080
-- MinIO Console: http://localhost:7001
-- OpenSearch Dashboards: http://localhost:5601
-- Kafka Conduktor: http://localhost:8082
-- Redis Insight: http://localhost:5540
 - Web UI: http://localhost:5173
 - Lab Data API: http://localhost:3009
 
@@ -73,21 +67,28 @@ Software layers:
 ```mermaid
 flowchart BT
   subgraph "Infrastructure & Data Persistence"
+    direction TB
     infra["openldr-infrastructure-super"]
     lab["openldr-lab-data"]
   end
 
   subgraph "Backend Microservices"
+    direction TB
     micro["openldr-microservices-super"]
+    micro_anchor((" "))
+    style micro_anchor fill:transparent,stroke:transparent
   end
 
   subgraph "Frontend Web UI"
+    direction TB
     web["openldr-web"]
+    web_anchor((" "))
+    style web_anchor fill:transparent,stroke:transparent
   end
 
-  infra --> micro
-  lab --> micro
-  micro --> web
+  infra --> micro_anchor
+  lab --> micro_anchor
+  micro_anchor --> web_anchor
 ```
 
 ### Docs
