@@ -68,20 +68,20 @@ cd ../openldr-lab-data
 - openldr-microservices-super/
 - openldr-web/
 
-Stack overview (bottom → top):
+Software layers:
 
 ```mermaid
 flowchart BT
-  subgraph "Infrastructure & Data Persistence Layer"
+  subgraph "Infrastructure & Data Persistence"
     infra["openldr-infrastructure-super"]
     lab["openldr-lab-data"]
   end
 
-  subgraph "Backend Microservices Layer"
+  subgraph "Backend Microservices"
     micro["openldr-microservices-super"]
   end
 
-  subgraph "Frontend Web UI layer"
+  subgraph "Frontend Web UI"
     web["openldr-web"]
   end
 
