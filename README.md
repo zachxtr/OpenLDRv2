@@ -72,16 +72,16 @@ Stack overview (bottom → top):
 
 ```mermaid
 flowchart BT
-  subgraph "Infrastructure & Data"
+  subgraph "Infrastructure & Data Persistence Layer"
     infra["openldr-infrastructure-super"]
     lab["openldr-lab-data"]
   end
 
-  subgraph "Microservices"
+  subgraph "Backend Microservices Layer"
     micro["openldr-microservices-super"]
   end
 
-  subgraph "Web UI"
+  subgraph "Frontend Web UI layer"
     web["openldr-web"]
   end
 
