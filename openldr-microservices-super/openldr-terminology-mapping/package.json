@@ -1,0 +1,19 @@
+{
+    "name": "openldr-terminology-mapping",
+    "version": "1.0.0",
+    "description": "OpenLDR Terminology Mapping Service - Simplified JavaScript service for generating terminology mappings from OCL",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "node src/index.js",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "Association of Public Health Laboratories (APHL)",
+    "license": "Apache-2.0",
+    "dependencies": {
+        "express": "^4.18.2",
+        "axios": "^1.6.0"
+    },
+    "devDependencies": {
+        "nodemon": "^3.0.1"
+    }
+}

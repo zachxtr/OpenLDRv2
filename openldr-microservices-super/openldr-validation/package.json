@@ -1,0 +1,20 @@
+{
+  "name": "openldr-validation",
+  "version": "1.0.0",
+  "description": "OpenLDR Validation Service - Validates incoming data with plugin schemas",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Association of Public Health Laboratories (APHL)",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@openldr/database": "^1.0.0",
+    "kafka-node": "^5.0.0",
+    "minio": "^8.0.3"
+  },
+  "devDependencies": {
+    "@openldr/database": "file:../../openldr-infrastructure-super/openldr-internal-database"
+  }
+}

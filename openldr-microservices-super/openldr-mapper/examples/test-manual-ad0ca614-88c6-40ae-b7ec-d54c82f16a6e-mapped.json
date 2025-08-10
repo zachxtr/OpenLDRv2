@@ -1,0 +1,73 @@
+{
+  "patientId": "TEST_P00022",
+  "testType": "ZLAB_TEST_PANEL",
+  "testDate": "2025-07-10",
+  "technician": "Test Tech 3",
+  "facilityType": "TEST_FACILITY",
+  "testData": {
+    "parasite_count": 526,
+    "concept_code": "ZLB_TREAT_ARTE",
+    "artemether_lumefantrine_treatment": "recommended"
+  },
+  "selectedConcepts": [
+    "ZLB_PARASITE_COUNT",
+    "ZLB_TREAT_ARTE"
+  ],
+  "notes": "Test message with 2 ZLAB terminology concepts",
+  "_mappings": {
+    "ZLB_TREAT_ARTE": {
+      "concept": {
+        "code": "ZLB_TREAT_ARTE",
+        "name": "Artemether-Lumefantrine",
+        "sourceUrl": "/orgs/ZLAB/sources/OpenLDR/concepts/ZLB_TREAT_ARTE/"
+      },
+      "mappings": [
+        {
+          "relationship": "SAME_AS",
+          "externalId": "SNOMED_TREAT_ARTE",
+          "toConceptCode": "430193006",
+          "toConceptName": "Artemether + lumefantrine (substance)",
+          "toSourceName": "SNOMED-CT",
+          "toSourceOwner": "IHTSDO",
+          "toSourceUrl": "/orgs/IHTSDO/sources/SNOMED-CT/"
+        },
+        {
+          "relationship": "SAME_AS",
+          "externalId": "LOINC_TREAT_ARTE",
+          "toConceptCode": "76437-3",
+          "toConceptName": "Treatment recommendation [Type] in Specimen",
+          "toSourceName": "LOINC",
+          "toSourceOwner": "Regenstrief",
+          "toSourceUrl": "/orgs/Regenstrief/sources/LOINC/"
+        }
+      ]
+    },
+    "ZLB_PARASITE_COUNT": {
+      "concept": {
+        "code": "ZLB_PARASITE_COUNT",
+        "name": "Parasite Count",
+        "sourceUrl": "/orgs/ZLAB/sources/OpenLDR/concepts/ZLB_PARASITE_COUNT/"
+      },
+      "mappings": [
+        {
+          "relationship": "SAME_AS",
+          "externalId": "SNOMED_PARASITE_COUNT",
+          "toConceptCode": "16541001",
+          "toConceptName": "Plasmodium falciparum (organism)",
+          "toSourceName": "SNOMED-CT",
+          "toSourceOwner": "IHTSDO",
+          "toSourceUrl": "/orgs/IHTSDO/sources/SNOMED-CT/"
+        },
+        {
+          "relationship": "SAME_AS",
+          "externalId": "LOINC_PARASITE_COUNT",
+          "toConceptCode": "664-3",
+          "toConceptName": "Plasmodium falciparum [#/volume] in Blood by Light microscopy",
+          "toSourceName": "LOINC",
+          "toSourceOwner": "Regenstrief",
+          "toSourceUrl": "/orgs/Regenstrief/sources/LOINC/"
+        }
+      ]
+    }
+  }
+}

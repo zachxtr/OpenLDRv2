@@ -1,0 +1,17 @@
+version: '3'
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    stdin_open: true
+    networks:
+      - openldr-network
+    ports:
+      - '3099:3000'
+    volumes:
+      - .:/app
+networks:
+  openldr-network:
+    name: openldr-network
+    external: true

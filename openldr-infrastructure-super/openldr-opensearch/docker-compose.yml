@@ -1,0 +1,44 @@
+services:
+  opensearch:
+    image: opensearchproject/opensearch:2.18.0
+    container_name: openldr-opensearch
+    hostname: openldr-opensearch
+    restart: unless-stopped
+    environment:
+      - discovery.type=single-node
+      - OPENSEARCH_JAVA_OPTS=-Xms${OPENSEARCH_MEMORY:-512m} -Xmx${OPENSEARCH_MEMORY:-512m}
+      - DISABLE_INSTALL_DEMO_CONFIG=true
+      - DISABLE_SECURITY_PLUGIN=true
+    ports:
+      - ${OPENSEARCH_PORT}:9200
+      - 9600:9600 # Performance Analyzer port (9600) - Internal monitoring and diagnostics port for OpenSearch metrics collection
+    networks:
+      - openldr-network-ext
+    volumes:
+      - opensearch-data:/usr/share/opensearch/data
+    deploy:
+      resources:
+        limits:
+          cpus: ${OPENSEARCH_CPU_LIMIT:-0}
+          memory: ${OPENSEARCH_MEMORY:-0}
+  opensearch-dashboard:
+    image: opensearchproject/opensearch-dashboards:2.18.0
+    container_name: openldr-opensearch-dashboard
+    ports:
+      - ${OPENSEARCH_DASHBOARD_PORT}:5601
+    environment:
+      - OPENSEARCH_HOSTS=["http://opensearch:9200"]
+      - DISABLE_SECURITY_DASHBOARDS_PLUGIN=true
+    networks:
+      - openldr-network-ext
+    depends_on:
+      - opensearch
+
+volumes:
+  opensearch-data: {}
+
+networks:
+  openldr-network-ext:
+    driver: ${DOCKER_NETWORK_DRIVER:-bridge}
+    name: ${DOCKER_NETWORK_NAME}
+    external: true

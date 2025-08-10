@@ -1,0 +1,14 @@
+{
+  "firstName": "Zach",
+  "lastName": "Finn",
+  "dob": "2025-07-01",
+  "sex": "Male",
+  "patientId": "test_1111",
+  "orderDate": "2025-07-01",
+  "orderProvider": "Bob",
+  "labFacility": "Bill",
+  "disease": "ZLB_PARASITE_COUNT",
+  "interpretation": "High",
+  "results": "33",
+  "referenceRange": "1-44"
+}

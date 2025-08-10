@@ -1,0 +1,10 @@
+[
+  {
+    "id": "data-processing-manual-data-entry-route",
+    "uri": "/api/v1/openldr/event/manual-data-entry",
+    "name": "Data processing manual data entry route",
+    "methods": ["POST", "OPTIONS"],
+    "rewrite_uri": ["/api/v1/openldr/event/manual-data-entry", "/data-processing/manual-data-entry"],
+    "upstream_url": "${DATA_PROCESSING_URL}"
+  }
+]

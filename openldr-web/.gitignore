@@ -1,0 +1,10 @@
+node_modules
+build
+.idea
+.react-router
+.env
+.env.local
+.env.development
+.env.production
+.env
+package-lock.json

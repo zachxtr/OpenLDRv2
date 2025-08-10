@@ -1,0 +1,25 @@
+{
+  "name": "openldr-entity-services",
+  "version": "1.0.0",
+  "description": "OpenLDR entity services - manages data access rules and core entity CRUD operations",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Association of Public Health Laboratories (APHL)",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@keycloak/keycloak-admin-client": "^16.1.1",
+    "@openldr/database": "^1.0.0",
+    "@opensearch-project/opensearch": "^3.5.1",
+    "express": "^4.21.2",
+    "minio": "^8.0.2",
+    "mysql2": "^3.11.5",
+    "sequelize": "^6.37.5",
+    "uuid": "^11.0.2"
+  },
+  "devDependencies": {
+    "@openldr/database": "file:../../openldr-infrastructure-super/openldr-internal-database"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "patientId": "TEST_P00022",
+  "testType": "ZLAB_TEST_PANEL",
+  "testDate": "2025-07-10",
+  "technician": "Test Tech 3",
+  "facilityType": "TEST_FACILITY",
+  "testData": {
+    "parasite_count": 526,
+    "concept_code": "ZLB_TREAT_ARTE",
+    "artemether_lumefantrine_treatment": "recommended"
+  },
+  "selectedConcepts": [
+    "ZLB_PARASITE_COUNT",
+    "ZLB_TREAT_ARTE"
+  ],
+  "notes": "Test message with 2 ZLAB terminology concepts"
+}

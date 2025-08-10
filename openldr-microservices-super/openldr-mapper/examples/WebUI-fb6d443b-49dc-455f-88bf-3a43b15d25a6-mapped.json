@@ -1,0 +1,43 @@
+{
+  "firstName": "Zach",
+  "lastName": "Finn",
+  "dob": "2025-07-01",
+  "sex": "Male",
+  "patientId": "test_1111",
+  "orderDate": "2025-07-01",
+  "orderProvider": "Bob",
+  "labFacility": "Bill",
+  "disease": "ZLB_PARASITE_COUNT",
+  "interpretation": "High",
+  "results": "33",
+  "referenceRange": "1-44",
+  "_mappings": {
+    "ZLB_PARASITE_COUNT": {
+      "concept": {
+        "code": "ZLB_PARASITE_COUNT",
+        "name": "Parasite Count",
+        "sourceUrl": "/orgs/ZLAB/sources/OpenLDR/concepts/ZLB_PARASITE_COUNT/"
+      },
+      "mappings": [
+        {
+          "relationship": "SAME_AS",
+          "externalId": "SNOMED_PARASITE_COUNT",
+          "toConceptCode": "16541001",
+          "toConceptName": "Plasmodium falciparum (organism)",
+          "toSourceName": "SNOMED-CT",
+          "toSourceOwner": "IHTSDO",
+          "toSourceUrl": "/orgs/IHTSDO/sources/SNOMED-CT/"
+        },
+        {
+          "relationship": "SAME_AS",
+          "externalId": "LOINC_PARASITE_COUNT",
+          "toConceptCode": "664-3",
+          "toConceptName": "Plasmodium falciparum [#/volume] in Blood by Light microscopy",
+          "toSourceName": "LOINC",
+          "toSourceOwner": "Regenstrief",
+          "toSourceUrl": "/orgs/Regenstrief/sources/LOINC/"
+        }
+      ]
+    }
+  }
+}

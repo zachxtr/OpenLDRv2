@@ -1,0 +1,33 @@
+services:
+  openldr-db:
+    image: mysql:8
+    container_name: openldr-db
+    hostname: openldr-db
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: openldr
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+    ports:
+      - "${MYSQL_PORT}:3306"
+    volumes:
+      - openldr-db-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u$$MYSQL_USER", "-p$$MYSQL_PASSWORD"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    networks:
+      - openldr-network-ext
+
+volumes:
+  openldr-db-data:
+    driver: local
+
+networks:
+  openldr-network-ext:
+    driver: ${DOCKER_NETWORK_DRIVER:-bridge}
+    name: ${DOCKER_NETWORK_NAME}
+    external: true

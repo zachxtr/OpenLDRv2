@@ -1,0 +1,36 @@
+{
+  "patientId": "P001234",
+  "testType": "HIV_VL",
+  "result": "< 200 copies/mL",
+  "resultValue": 150,
+  "resultUnits": "copies/mL",
+  "testDate": "2024-07-03",
+  "specimenType": "Plasma",
+  "specimenCollectionDate": "2024-07-02",
+  "technician": "Sarah Johnson",
+  "reviewedBy": "Dr. Robert Smith",
+  "status": "UNDETECTABLE",
+  "referenceRange": "< 200",
+  "testMethod": "PCR",
+  "analyzer": "COBAS-6800",
+  "notes": "Patient reports good adherence to ART. Routine monitoring.",
+  "urgency": "ROUTINE",
+  "repeatTest": false,
+  "qualityControl": {
+    "passed": true,
+    "controlLot": "QC-2024-001",
+    "controlExpiry": "2024-12-31"
+  },
+  "clinicalInfo": {
+    "diagnosis": "HIV infection",
+    "therapy": "TDF/3TC/EFV",
+    "adherence": "Good",
+    "symptoms": "None reported"
+  },
+  "formMetadata": {
+    "formVersion": "1.0",
+    "entryMethod": "MANUAL",
+    "entryTimestamp": "2024-07-03T15:30:00Z",
+    "validated": true
+  }
+}

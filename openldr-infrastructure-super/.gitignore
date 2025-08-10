@@ -1,0 +1,7 @@
+*.log
+.idea
+.env
+node_modules
+package-lock.json
+temp_*
+dist

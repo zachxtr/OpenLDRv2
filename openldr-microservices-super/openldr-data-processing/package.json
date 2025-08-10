@@ -1,0 +1,26 @@
+{
+  "name": "openldr-data-processing",
+  "version": "1.0.0",
+  "description": "OpenLDR data processing service - authenticates the data feed and saves raw message object in minio",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Association of Public Health Laboratories (APHL)",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@openldr/database": "^1.0.0",
+    "@keycloak/keycloak-admin-client": "^16.1.1",
+    "axios": "^1.7.9",
+    "express": "^4.21.2",
+    "fhir": "^4.12.0",
+    "jsonwebtoken": "^9.0.2",
+    "minio": "^8.0.2",
+    "mysql2": "^3.11.5",
+    "sequelize": "^6.37.5"
+  },
+  "devDependencies": {
+    "@openldr/database": "file:../../openldr-infrastructure-super/openldr-internal-database"
+  }
+}
